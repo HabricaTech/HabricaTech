@@ -106,12 +106,7 @@ export default function HomePage() {
         />
 
         <div className="relative mx-auto max-w-4xl px-6 text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#0F6863]/25 bg-[#0F6863]/8 px-4 py-1.5 text-xs font-medium text-[#0F6863] backdrop-blur-sm dark:border-[#0F6863]/40 dark:bg-[#0F6863]/15 dark:text-[#35b8b0]">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#0F6863] dark:bg-[#35b8b0]" />
-            Software Development &amp; Digital Solutions
-          </div>
-
-          <h1 className="mt-7 font-display text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-neutral-950 dark:text-white sm:text-6xl lg:text-[4.15rem]">
+          <h1 className="font-display text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-neutral-950 dark:text-white sm:text-6xl lg:text-[4.15rem]">
             Building Digital Solutions That{" "}
             <span className="text-[#0F6863] dark:text-[#2bb3aa]">
               Move Businesses Forward.
