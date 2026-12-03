@@ -15,26 +15,35 @@ export function CtaBanner({
   href = "/contact",
 }: CtaBannerProps) {
   return (
-    <section className="border-t border-neutral-200 bg-white py-20 dark:border-neutral-800 dark:bg-black">
+    <section className="border-t border-neutral-200 bg-white py-20 dark:border-neutral-900 dark:bg-black lg:py-24">
       <div className="mx-auto max-w-6xl px-6">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-2xl border border-neutral-200 bg-neutral-50 p-8 dark:border-neutral-800 dark:bg-neutral-950 sm:p-12 md:flex-row md:items-center">
-          <div className="max-w-xl">
-            <h2 className="font-display text-2xl font-semibold tracking-tight text-neutral-950 dark:text-white sm:text-3xl">
-              {headline}
-            </h2>
-            {subtext && (
-              <p className="mt-2.5 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
-                {subtext}
-              </p>
-            )}
+        <div className="relative overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-950 px-8 py-12 text-white shadow-xl dark:border-neutral-800 dark:bg-neutral-950 sm:px-12 sm:py-14">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#0F6863]/30 blur-3xl"
+          />
+          <div className="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+            <div className="max-w-xl">
+              <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#35b8b0]">
+                Start a Conversation
+              </span>
+              <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                {headline}
+              </h2>
+              {subtext && (
+                <p className="mt-3 text-sm leading-relaxed text-neutral-300 sm:text-base">
+                  {subtext}
+                </p>
+              )}
+            </div>
+            <Link
+              href={href}
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#0F6863] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#0F6863]/25 transition-all hover:bg-[#14807a]"
+            >
+              {buttonText}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
-          <Link
-            href={href}
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#0F6863] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0c5450]"
-          >
-            {buttonText}
-            <ArrowRight className="h-4 w-4" />
-          </Link>
         </div>
       </div>
     </section>

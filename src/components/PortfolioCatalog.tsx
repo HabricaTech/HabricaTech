@@ -56,7 +56,7 @@ export function PortfolioCatalog() {
         {filteredProjects.map((project) => (
           <article
             key={project.slug}
-            className="flex flex-col justify-between rounded-xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-black"
+            className="group flex flex-col justify-between rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_14px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#0F6863]/50 hover:shadow-[0_12px_30px_rgba(15,104,99,0.08)] dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#0F6863]/60"
           >
             <div>
               <ProjectMockup

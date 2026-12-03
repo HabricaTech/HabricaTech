@@ -12,13 +12,17 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <>
-      <section className="bg-white py-20 dark:bg-black lg:py-24">
-        <div className="mx-auto max-w-6xl px-6">
+      <section className="relative overflow-hidden bg-white py-20 dark:bg-black lg:py-24">
+        <div
+          aria-hidden="true"
+          className="bg-teal-glow pointer-events-none absolute inset-x-0 top-0 h-[360px]"
+        />
+        <div className="relative mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#0F6863]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#0F6863] dark:text-[#35b8b0]">
               Services
             </p>
-            <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-neutral-950 dark:text-white sm:text-5xl">
+            <h1 className="mt-3 font-display text-4xl font-semibold tracking-[-0.02em] text-neutral-950 dark:text-white sm:text-5xl">
               Software capabilities tailored to business needs.
             </h1>
             <p className="mt-5 text-base leading-relaxed text-neutral-600 dark:text-neutral-400 sm:text-lg">

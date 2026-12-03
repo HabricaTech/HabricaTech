@@ -6,7 +6,7 @@ export function ServiceDetailCard({ service }: { service: ServiceItem }) {
   return (
     <article
       id={service.id}
-      className="scroll-mt-24 rounded-xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-black sm:p-8"
+      className="scroll-mt-24 rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_14px_rgba(0,0,0,0.03)] transition-colors hover:border-[#0F6863]/40 dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#0F6863]/50 sm:p-8"
     >
       <div className="grid gap-8 lg:grid-cols-12">
         <div className="lg:col-span-5">

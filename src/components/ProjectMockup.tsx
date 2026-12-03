@@ -9,91 +9,198 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
   return (
     <div
       aria-label={`${title} preview`}
-      className="aspect-[16/10] w-full overflow-hidden rounded-xl border border-neutral-200 bg-neutral-50 p-3.5 dark:border-neutral-800 dark:bg-neutral-950"
+      className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-neutral-200/90 bg-neutral-100/70 p-3 dark:border-neutral-800 dark:bg-neutral-950"
     >
-      <div className="flex h-full flex-col justify-between rounded-lg border border-neutral-200 bg-white p-4 dark:border-neutral-800 dark:bg-black">
-        <div className="flex items-center justify-between">
+      <div className="flex h-full flex-col justify-between rounded-lg border border-neutral-200/90 bg-white p-3.5 shadow-[0_8px_24px_rgba(0,0,0,0.05)] transition-transform duration-300 group-hover:scale-[1.018] dark:border-neutral-800 dark:bg-black dark:shadow-none">
+        {/* Window bar */}
+        <div className="flex items-center justify-between border-b border-neutral-100 pb-2 dark:border-neutral-900">
           <div className="flex items-center gap-1.5">
             <span className="h-2 w-2 rounded-full bg-neutral-300 dark:bg-neutral-700" />
             <span className="h-2 w-2 rounded-full bg-neutral-300 dark:bg-neutral-700" />
             <span className="h-2 w-2 rounded-full bg-neutral-300 dark:bg-neutral-700" />
           </div>
-          <span className="h-2 w-10 rounded-full bg-[#0F6863]/40" />
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0F6863]/10 px-2 py-0.5 font-mono text-[9px] font-medium text-[#0F6863] dark:text-[#35b8b0]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#0F6863] dark:bg-[#35b8b0]" />
+            {variant === "nexus-erp" && "ERP · LEDGER"}
+            {variant === "verve-saas" && "SAAS · BILLING"}
+            {variant === "meridian-ai" && "AI · EXTRACT"}
+            {variant === "cartflow-b2b" && "B2B · ORDERS"}
+            {variant === "fieldpulse-mobile" && "MOBILE · SYNC"}
+          </span>
         </div>
 
+        {/* Crisp mini product UI */}
         {variant === "nexus-erp" && (
-          <div className="my-auto grid grid-cols-3 gap-2.5">
-            <div className="col-span-1 space-y-2 rounded-lg border border-neutral-200 p-2.5 dark:border-neutral-800">
-              <div className="h-2 w-full rounded bg-[#0F6863]" />
-              <div className="h-2 w-3/4 rounded bg-neutral-200 dark:bg-neutral-800" />
-              <div className="h-2 w-5/6 rounded bg-neutral-200 dark:bg-neutral-800" />
-            </div>
-            <div className="col-span-2 space-y-2">
-              <div className="grid grid-cols-2 gap-2">
-                <div className="h-10 rounded-lg border border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-950" />
-                <div className="h-10 rounded-lg border border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-950" />
+          <div className="my-auto grid grid-cols-12 gap-2.5 pt-2">
+            <div className="col-span-4 flex flex-col justify-between rounded-lg border border-neutral-200/80 bg-neutral-50/80 p-2.5 dark:border-neutral-800 dark:bg-neutral-950">
+              <div className="space-y-1.5 text-[10px]">
+                <div className="rounded bg-[#0F6863] px-2 py-1 font-medium text-white">
+                  Ledger
+                </div>
+                <div className="px-2 py-0.5 text-neutral-500">Orders</div>
+                <div className="px-2 py-0.5 text-neutral-500">Stock</div>
               </div>
-              <div className="h-10 rounded-lg border border-neutral-200 bg-[#0F6863]/10 dark:border-neutral-800" />
+              <div className="font-mono text-[9px] text-[#0F6863] dark:text-[#35b8b0]">
+                Hub Synced
+              </div>
+            </div>
+            <div className="col-span-8 flex flex-col justify-between gap-2">
+              <div className="grid grid-cols-2 gap-2">
+                <div className="rounded-lg border border-neutral-200/80 p-2.5 dark:border-neutral-800">
+                  <div className="text-[9px] text-neutral-500">Active SKUs</div>
+                  <div className="mt-0.5 font-display text-sm font-semibold text-neutral-950 dark:text-white">
+                    2,480
+                  </div>
+                </div>
+                <div className="rounded-lg border border-neutral-200/80 p-2.5 dark:border-neutral-800">
+                  <div className="text-[9px] text-neutral-500">Integrity</div>
+                  <div className="mt-0.5 font-display text-sm font-semibold text-[#0F6863] dark:text-[#35b8b0]">
+                    100%
+                  </div>
+                </div>
+              </div>
+              <div className="flex h-11 items-end gap-1.5 rounded-lg border border-neutral-200/80 bg-neutral-50/70 px-2.5 py-2 dark:border-neutral-800 dark:bg-neutral-950">
+                {[45, 62, 54, 78, 70, 94].map((h, i) => (
+                  <div
+                    key={i}
+                    className="flex-1 rounded-t-sm bg-[#0F6863]"
+                    style={{ height: `${h}%`, opacity: 0.4 + i * 0.1 }}
+                  />
+                ))}
+              </div>
             </div>
           </div>
         )}
 
         {variant === "verve-saas" && (
-          <div className="my-auto space-y-3">
-            <div className="flex items-center justify-between">
-              <div className="h-3 w-28 rounded-full bg-neutral-900 dark:bg-white" />
-              <div className="h-5 w-14 rounded bg-[#0F6863]" />
-            </div>
-            <div className="space-y-2">
-              <div className="h-2.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900">
-                <div className="h-2.5 w-3/4 rounded-full bg-[#0F6863]" />
+          <div className="my-auto space-y-2.5 pt-2">
+            <div className="flex items-center justify-between rounded-lg border border-neutral-200/80 bg-neutral-50/80 px-3 py-2 dark:border-neutral-800 dark:bg-neutral-950">
+              <div>
+                <div className="text-[11px] font-semibold text-neutral-950 dark:text-white">
+                  Tenant Workspace
+                </div>
+                <div className="font-mono text-[9px] text-neutral-500">
+                  Growth Plan · RBAC
+                </div>
               </div>
-              <div className="h-2.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900">
-                <div className="h-2.5 w-1/2 rounded-full bg-[#0F6863]/70" />
+              <span className="rounded-md bg-[#0F6863] px-2.5 py-1 text-[9px] font-medium text-white">
+                Active
+              </span>
+            </div>
+            <div className="space-y-2 rounded-lg border border-neutral-200/80 p-2.5 dark:border-neutral-800">
+              <div>
+                <div className="flex justify-between text-[9px] text-neutral-500">
+                  <span>API Quota</span>
+                  <span className="font-mono text-[#0F6863] dark:text-[#35b8b0]">
+                    78%
+                  </span>
+                </div>
+                <div className="mt-1 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900">
+                  <div className="h-1.5 w-[78%] rounded-full bg-[#0F6863]" />
+                </div>
+              </div>
+              <div>
+                <div className="flex justify-between text-[9px] text-neutral-500">
+                  <span>Team Seats</span>
+                  <span className="font-mono text-[#0F6863] dark:text-[#35b8b0]">
+                    18 / 25
+                  </span>
+                </div>
+                <div className="mt-1 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900">
+                  <div className="h-1.5 w-[72%] rounded-full bg-[#0F6863]/75" />
+                </div>
               </div>
             </div>
           </div>
         )}
 
         {variant === "meridian-ai" && (
-          <div className="my-auto grid grid-cols-2 gap-3">
-            <div className="space-y-2 rounded-lg border border-neutral-200 bg-neutral-50 p-3 dark:border-neutral-800 dark:bg-neutral-950">
-              <div className="h-2 w-12 rounded bg-[#0F6863]" />
-              <div className="h-2 w-full rounded bg-neutral-200 dark:bg-neutral-800" />
-              <div className="h-2 w-4/5 rounded bg-neutral-200 dark:bg-neutral-800" />
+          <div className="my-auto grid grid-cols-2 gap-2.5 pt-2">
+            <div className="flex flex-col justify-between rounded-lg border border-neutral-200/80 bg-neutral-50/80 p-3 dark:border-neutral-800 dark:bg-neutral-950">
+              <div className="font-mono text-[9px] text-neutral-500">
+                INVOICE PDF
+              </div>
+              <div className="my-2 space-y-1 text-[10px] text-neutral-700 dark:text-neutral-300">
+                <div className="flex justify-between">
+                  <span>#841</span>
+                  <span className="font-mono">$1,720</span>
+                </div>
+                <div className="flex justify-between text-neutral-500">
+                  <span>Tax</span>
+                  <span className="font-mono">$0.00</span>
+                </div>
+              </div>
+              <div className="font-mono text-[9px] text-[#0F6863] dark:text-[#35b8b0]">
+                98.6% Conf.
+              </div>
             </div>
-            <div className="space-y-2 rounded-lg border border-neutral-200 bg-neutral-50 p-3 dark:border-neutral-800 dark:bg-neutral-950">
-              <div className="h-2 w-14 rounded bg-neutral-900 dark:bg-white" />
-              <div className="h-2 w-3/4 rounded bg-[#0F6863]/60" />
-              <div className="h-6 w-full rounded bg-[#0F6863]" />
+            <div className="flex flex-col justify-between rounded-lg border border-[#0F6863]/35 bg-[#0F6863]/5 p-3 dark:bg-[#0F6863]/10">
+              <div className="font-mono text-[9px] text-[#0F6863] dark:text-[#35b8b0]">
+                JSON OUTPUT
+              </div>
+              <div className="my-2 font-mono text-[9px] leading-relaxed text-neutral-700 dark:text-neutral-300">
+                <div>{`"valid": true`}</div>
+                <div>{`"total": 1720`}</div>
+              </div>
+              <div className="rounded bg-[#0F6863] py-1 text-center text-[9px] font-medium text-white">
+                Approve
+              </div>
             </div>
           </div>
         )}
 
         {variant === "cartflow-b2b" && (
-          <div className="my-auto space-y-2">
-            <div className="h-7 rounded-md border border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-950" />
-            <div className="h-7 rounded-md border border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-950" />
-            <div className="ml-auto h-6 w-20 rounded-md bg-[#0F6863]" />
+          <div className="my-auto space-y-1.5 pt-2 font-mono text-[10px]">
+            {[
+              ["SKU-4021", "150", "$24.50"],
+              ["SKU-4089", "300", "$18.00"],
+              ["SKU-5104", "40", "$62.00"],
+            ].map(([sku, qty, price]) => (
+              <div
+                key={sku}
+                className="flex items-center justify-between rounded-md border border-neutral-200/80 bg-neutral-50/70 px-2.5 py-1.5 dark:border-neutral-800 dark:bg-neutral-950"
+              >
+                <span className="text-neutral-900 dark:text-neutral-100">
+                  {sku}
+                </span>
+                <span className="text-neutral-500">{qty} qty</span>
+                <span className="text-[#0F6863] dark:text-[#35b8b0]">
+                  {price}
+                </span>
+              </div>
+            ))}
           </div>
         )}
 
         {variant === "fieldpulse-mobile" && (
-          <div className="my-auto flex items-center justify-center gap-4">
-            <div className="h-20 w-32 rounded-lg border border-neutral-200 bg-neutral-50 p-2.5 dark:border-neutral-800 dark:bg-neutral-950">
-              <div className="h-2 w-14 rounded bg-[#0F6863]" />
-              <div className="mt-2 h-2 w-full rounded bg-neutral-200 dark:bg-neutral-800" />
-              <div className="mt-1.5 h-2 w-3/4 rounded bg-neutral-200 dark:bg-neutral-800" />
+          <div className="my-auto flex items-center justify-center gap-4 pt-2">
+            <div className="w-36 space-y-1.5 rounded-lg border border-neutral-200/80 bg-neutral-50/80 p-2.5 dark:border-neutral-800 dark:bg-neutral-950">
+              <div className="font-mono text-[9px] text-[#0F6863] dark:text-[#35b8b0]">
+                DISPATCH
+              </div>
+              <div className="text-[10px] font-medium text-neutral-900 dark:text-white">
+                Job #312 · On Site
+              </div>
+              <div className="text-[9px] text-neutral-500">
+                Offline queue ready
+              </div>
             </div>
-            <div className="h-24 w-14 rounded-xl border border-neutral-200 bg-neutral-50 p-2 dark:border-neutral-800 dark:bg-neutral-950">
+            <div className="flex h-24 w-16 flex-col justify-between rounded-xl border border-neutral-300 bg-neutral-50 p-2 shadow-sm dark:border-neutral-700 dark:bg-neutral-950">
               <div className="mx-auto h-1 w-5 rounded bg-neutral-300 dark:bg-neutral-700" />
-              <div className="mt-3 h-8 rounded bg-white dark:bg-black" />
-              <div className="mt-2 h-3 rounded bg-[#0F6863]" />
+              <div className="rounded border border-neutral-200 bg-white p-1.5 text-center font-mono text-[8px] text-neutral-700 dark:border-neutral-800 dark:bg-black dark:text-neutral-300">
+                Signed ✓
+              </div>
+              <div className="rounded bg-[#0F6863] py-0.5 text-center text-[8px] font-medium text-white">
+                Sync
+              </div>
             </div>
           </div>
         )}
 
-        <div className="h-1 w-12 rounded-full bg-neutral-200 dark:bg-neutral-800" />
+        <div className="flex items-center justify-between pt-1.5 text-[9px] text-neutral-400">
+          <span>Habrica Tech</span>
+          <span className="font-mono">UI Preview</span>
+        </div>
       </div>
     </div>
   );
