@@ -8,7 +8,7 @@ export function BrandLogo({ href = "/" }: BrandLogoProps) {
   const content = (
     <span className="inline-flex items-center gap-2.5 group">
       <span
-        className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#11291D] text-white transition-opacity group-hover:opacity-90"
+        className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#A50123] text-white transition-opacity group-hover:opacity-90"
         aria-hidden="true"
       >
         <svg
@@ -27,7 +27,7 @@ export function BrandLogo({ href = "/" }: BrandLogoProps) {
         </svg>
       </span>
       <span className="font-display text-base font-semibold tracking-tight text-neutral-950 dark:text-white">
-        Habrica <span className="text-[#11291D] dark:text-[#6BBF92]">Tech</span>
+        Habrica <span className="text-[#A50123] dark:text-[#F25C78]">Tech</span>
       </span>
     </span>
   );

@@ -66,7 +66,7 @@ export default function AboutPage() {
         />
         <div className="relative mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#11291D] dark:text-[#6BBF92]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#A50123] dark:text-[#F25C78]">
               About Habrica Tech
             </p>
             <h1 className="mt-3 font-display text-4xl font-semibold tracking-[-0.02em] text-neutral-950 dark:text-white sm:text-5xl">
@@ -86,7 +86,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-6xl px-6">
           <div className="grid gap-6 md:grid-cols-2">
             <div className="rounded-xl border border-neutral-200 bg-white p-8 dark:border-neutral-800 dark:bg-black">
-              <div className="font-mono text-xs uppercase tracking-wider text-[#11291D] dark:text-[#6BBF92]">
+              <div className="font-mono text-xs uppercase tracking-wider text-[#A50123] dark:text-[#F25C78]">
                 Our Mission
               </div>
               <p className="mt-3 font-display text-xl font-semibold leading-snug text-neutral-950 dark:text-white">
@@ -96,7 +96,7 @@ export default function AboutPage() {
             </div>
 
             <div className="rounded-xl border border-neutral-200 bg-white p-8 dark:border-neutral-800 dark:bg-black">
-              <div className="font-mono text-xs uppercase tracking-wider text-[#11291D] dark:text-[#6BBF92]">
+              <div className="font-mono text-xs uppercase tracking-wider text-[#A50123] dark:text-[#F25C78]">
                 Our Vision
               </div>
               <p className="mt-3 font-display text-xl font-semibold leading-snug text-neutral-950 dark:text-white">
@@ -136,7 +136,7 @@ export default function AboutPage() {
       <section className="border-t border-neutral-200 bg-neutral-50 py-16 dark:border-neutral-800 dark:bg-neutral-950 lg:py-20">
         <div className="mx-auto max-w-6xl px-6">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#11291D] dark:text-[#6BBF92]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#A50123] dark:text-[#F25C78]">
               Our Team
             </p>
             <h2 className="mt-2 font-display text-2xl font-semibold text-neutral-950 dark:text-white sm:text-3xl">
@@ -170,7 +170,7 @@ export default function AboutPage() {
             </span>
             <Link
               href="/services"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#11291D] dark:text-[#6BBF92] hover:underline"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#A50123] dark:text-[#F25C78] hover:underline"
             >
               Explore our services
               <ArrowRight className="h-4 w-4" />
