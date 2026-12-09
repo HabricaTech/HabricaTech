@@ -19,7 +19,7 @@ export default function ServicesPage() {
         />
         <div className="relative mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#172B45] dark:text-[#7FB0E6]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#6E3511] dark:text-[#D98B5F]">
               Services
             </p>
             <h1 className="mt-3 font-display text-4xl font-semibold tracking-[-0.02em] text-neutral-950 dark:text-white sm:text-5xl">
@@ -37,7 +37,7 @@ export default function ServicesPage() {
               <a
                 key={service.id}
                 href={`#${service.id}`}
-                className="rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 transition-colors hover:border-[#172B45] hover:text-[#172B45] dark:hover:text-[#7FB0E6] dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-300 dark:hover:border-[#172B45]"
+                className="rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 transition-colors hover:border-[#6E3511] hover:text-[#6E3511] dark:hover:text-[#D98B5F] dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-300 dark:hover:border-[#6E3511]"
               >
                 {service.number} · {service.shortTitle}
               </a>

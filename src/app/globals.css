@@ -8,8 +8,8 @@
   --fg: #0a0a0a;
   --muted: #525252;
   --border: #e5e5e5;
-  --secondary: #172b45;
-  --secondary-hover: #0f1f34;
+  --secondary: #6e3511;
+  --secondary-hover: #55280c;
 }
 
 .dark {
@@ -18,8 +18,8 @@
   --fg: #ffffff;
   --muted: #a3a3a3;
   --border: #1f1f1f;
-  --secondary: #172b45;
-  --secondary-hover: #1f395c;
+  --secondary: #6e3511;
+  --secondary-hover: #874419;
 }
 
 @theme inline {
@@ -54,45 +54,45 @@ h4,
 .bg-teal-glow {
   background: radial-gradient(
     ellipse 65% 55% at 50% 0%,
-    rgba(23, 43, 69, 0.14) 0%,
-    rgba(23, 43, 69, 0) 100%
+    rgba(110, 53, 17, 0.13) 0%,
+    rgba(110, 53, 17, 0) 100%
   );
 }
 
 .dark .bg-teal-glow {
   background: radial-gradient(
     ellipse 65% 55% at 50% 0%,
-    rgba(23, 43, 69, 0.5) 0%,
-    rgba(23, 43, 69, 0) 100%
+    rgba(110, 53, 17, 0.42) 0%,
+    rgba(110, 53, 17, 0) 100%
   );
 }
 
 .hero-grid-fade {
   background-image:
-    linear-gradient(to right, rgba(23, 43, 69, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(23, 43, 69, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(110, 53, 17, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(110, 53, 17, 0.08) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 70% 75% at 50% 30%, #000 35%, transparent 100%);
 }
 
 .dark .hero-grid-fade {
   background-image:
-    linear-gradient(to right, rgba(127, 176, 230, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(127, 176, 230, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(217, 139, 95, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 139, 95, 0.08) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 70% 75% at 50% 30%, #000 35%, transparent 100%);
 }
 
 *:focus-visible {
-  outline: 2px solid #172b45;
+  outline: 2px solid #6e3511;
   outline-offset: 2px;
 }
 
 .dark *:focus-visible {
-  outline: 2px solid #7fb0e6;
+  outline: 2px solid #d98b5f;
 }
 
 ::selection {
-  background-color: rgba(23, 43, 69, 0.2);
+  background-color: rgba(110, 53, 17, 0.22);
   color: inherit;
 }

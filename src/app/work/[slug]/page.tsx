@@ -37,14 +37,14 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
         <div className="mx-auto max-w-6xl px-6">
           <Link
             href="/work"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 hover:text-[#172B45] dark:hover:text-[#7FB0E6] dark:text-neutral-400"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 hover:text-[#6E3511] dark:hover:text-[#D98B5F] dark:text-neutral-400"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             Back to Our Work
           </Link>
 
           <div className="mt-5 flex flex-wrap items-center gap-3">
-            <span className="font-mono text-xs uppercase tracking-wider text-[#172B45] dark:text-[#7FB0E6]">
+            <span className="font-mono text-xs uppercase tracking-wider text-[#6E3511] dark:text-[#D98B5F]">
               {project.category}
             </span>
             <span className="font-mono text-xs text-neutral-500">
@@ -63,7 +63,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
               href={`/contact?service=${encodeURIComponent(project.category)}`}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#172B45] px-4 py-2.5 text-sm font-medium text-white hover:bg-[#0f1f34]"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#6E3511] px-4 py-2.5 text-sm font-medium text-white hover:bg-[#55280c]"
             >
               Build Similar Solution
               <ArrowRight className="h-4 w-4" />
@@ -91,7 +91,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
 
               <div className="grid gap-6 sm:grid-cols-2">
                 <div className="rounded-xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-black">
-                  <div className="font-mono text-xs uppercase tracking-wider text-[#172B45] dark:text-[#7FB0E6]">
+                  <div className="font-mono text-xs uppercase tracking-wider text-[#6E3511] dark:text-[#D98B5F]">
                     Business Problem
                   </div>
                   <p className="mt-2.5 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
@@ -100,7 +100,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 </div>
 
                 <div className="rounded-xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-black">
-                  <div className="font-mono text-xs uppercase tracking-wider text-[#172B45] dark:text-[#7FB0E6]">
+                  <div className="font-mono text-xs uppercase tracking-wider text-[#6E3511] dark:text-[#D98B5F]">
                     Our Solution
                   </div>
                   <p className="mt-2.5 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
@@ -110,7 +110,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               </div>
 
               <div className="rounded-xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-black">
-                <div className="font-mono text-xs uppercase tracking-wider text-[#172B45] dark:text-[#7FB0E6]">
+                <div className="font-mono text-xs uppercase tracking-wider text-[#6E3511] dark:text-[#D98B5F]">
                   Main Features
                 </div>
                 <ul className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -119,7 +119,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                       key={feature}
                       className="flex items-start gap-2 text-sm text-neutral-700 dark:text-neutral-300"
                     >
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#172B45]" />
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#6E3511]" />
                       <span>{feature}</span>
                     </li>
                   ))}
@@ -153,7 +153,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 </h3>
                 <Link
                   href={`/work/${nextProject.slug}`}
-                  className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-[#172B45] dark:text-[#7FB0E6] hover:underline"
+                  className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-[#6E3511] dark:text-[#D98B5F] hover:underline"
                 >
                   View project
                   <ArrowRight className="h-4 w-4" />

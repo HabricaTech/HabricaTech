@@ -18,7 +18,7 @@ export default function WorkPage() {
         />
         <div className="relative mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#172B45] dark:text-[#7FB0E6]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#6E3511] dark:text-[#D98B5F]">
               Our Work
             </p>
             <h1 className="mt-3 font-display text-4xl font-semibold tracking-[-0.02em] text-neutral-950 dark:text-white sm:text-5xl">

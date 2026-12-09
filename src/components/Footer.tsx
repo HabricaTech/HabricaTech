@@ -16,7 +16,7 @@ export function Footer() {
             </p>
             <a
               href={`mailto:${siteConfig.email}`}
-              className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-[#172B45] dark:text-[#7FB0E6] hover:underline dark:text-[#7FB0E6]"
+              className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-[#6E3511] dark:text-[#D98B5F] hover:underline dark:text-[#D98B5F]"
             >
               {siteConfig.email}
               <ArrowUpRight className="h-3.5 w-3.5" />
@@ -33,7 +33,7 @@ export function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-neutral-600 transition-colors hover:text-[#172B45] dark:text-neutral-400 dark:hover:text-[#7FB0E6]"
+                      className="text-neutral-600 transition-colors hover:text-[#6E3511] dark:text-neutral-400 dark:hover:text-[#D98B5F]"
                     >
                       {link.label}
                     </Link>
@@ -51,7 +51,7 @@ export function Footer() {
                   <li key={service.id}>
                     <Link
                       href={`/services#${service.id}`}
-                      className="text-neutral-600 transition-colors hover:text-[#172B45] dark:text-neutral-400 dark:hover:text-[#7FB0E6]"
+                      className="text-neutral-600 transition-colors hover:text-[#6E3511] dark:text-neutral-400 dark:hover:text-[#D98B5F]"
                     >
                       {service.shortTitle}
                     </Link>
@@ -69,7 +69,7 @@ export function Footer() {
               </p>
               <Link
                 href="/contact"
-                className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-[#172B45] dark:text-[#7FB0E6] hover:underline dark:text-[#7FB0E6]"
+                className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-[#6E3511] dark:text-[#D98B5F] hover:underline dark:text-[#D98B5F]"
               >
                 Start a Project →
               </Link>
