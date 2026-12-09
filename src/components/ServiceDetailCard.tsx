@@ -6,11 +6,11 @@ export function ServiceDetailCard({ service }: { service: ServiceItem }) {
   return (
     <article
       id={service.id}
-      className="scroll-mt-24 rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_14px_rgba(0,0,0,0.03)] transition-colors hover:border-[#A50123]/40 dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#A50123]/50 sm:p-8"
+      className="scroll-mt-24 rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_14px_rgba(0,0,0,0.03)] transition-colors hover:border-[#3B2418]/40 dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#3B2418]/50 sm:p-8"
     >
       <div className="grid gap-8 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <span className="font-mono text-xs font-medium text-[#A50123] dark:text-[#F25C78]">
+          <span className="font-mono text-xs font-medium text-[#3B2418] dark:text-[#C89B84]">
             SERVICE {service.number}
           </span>
           <h2 className="mt-2 font-display text-2xl font-semibold text-neutral-950 dark:text-white">
@@ -21,7 +21,7 @@ export function ServiceDetailCard({ service }: { service: ServiceItem }) {
           </p>
 
           <div className="mt-5 rounded-lg border border-neutral-200 bg-neutral-50 p-4 dark:border-neutral-800 dark:bg-neutral-950">
-            <div className="font-mono text-[11px] uppercase tracking-wider text-[#A50123] dark:text-[#F25C78]">
+            <div className="font-mono text-[11px] uppercase tracking-wider text-[#3B2418] dark:text-[#C89B84]">
               Problem Solved
             </div>
             <p className="mt-1.5 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
@@ -39,7 +39,7 @@ export function ServiceDetailCard({ service }: { service: ServiceItem }) {
               <ul className="mt-3 space-y-2 text-sm text-neutral-700 dark:text-neutral-300">
                 {service.benefits.map((benefit) => (
                   <li key={benefit} className="flex items-start gap-2">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#A50123]" />
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#3B2418]" />
                     <span>{benefit}</span>
                   </li>
                 ))}
@@ -70,7 +70,7 @@ export function ServiceDetailCard({ service }: { service: ServiceItem }) {
 
             <Link
               href={`/contact?service=${encodeURIComponent(service.title)}`}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#A50123] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#86011c]"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#3B2418] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#2a1910]"
             >
               Discuss Service
               <ArrowRight className="h-4 w-4" />

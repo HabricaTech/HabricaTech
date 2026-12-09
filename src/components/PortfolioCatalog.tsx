@@ -37,8 +37,8 @@ export function PortfolioCatalog() {
                 onClick={() => setSelectedCategory(cat)}
                 className={`rounded-lg px-3.5 py-2 text-xs font-medium transition-colors sm:text-sm ${
                   active
-                    ? "bg-[#A50123] text-white"
-                    : "border border-neutral-200 bg-white text-neutral-700 hover:border-[#A50123] dark:border-neutral-800 dark:bg-black dark:text-neutral-300"
+                    ? "bg-[#3B2418] text-white"
+                    : "border border-neutral-200 bg-white text-neutral-700 hover:border-[#3B2418] dark:border-neutral-800 dark:bg-black dark:text-neutral-300"
                 }`}
               >
                 {cat}
@@ -56,7 +56,7 @@ export function PortfolioCatalog() {
         {filteredProjects.map((project) => (
           <article
             key={project.slug}
-            className="group flex flex-col justify-between rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_14px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#A50123]/50 hover:shadow-[0_12px_30px_rgba(165,1,35,0.12)] dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#A50123]/60"
+            className="group flex flex-col justify-between rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_14px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#3B2418]/50 hover:shadow-[0_12px_30px_rgba(59,36,24,0.10)] dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#3B2418]/60"
           >
             <div>
               <ProjectMockup
@@ -65,7 +65,7 @@ export function PortfolioCatalog() {
               />
 
               <div className="mt-5 flex items-center justify-between gap-2">
-                <span className="font-mono text-[11px] uppercase tracking-wider text-[#A50123] dark:text-[#F25C78]">
+                <span className="font-mono text-[11px] uppercase tracking-wider text-[#3B2418] dark:text-[#C89B84]">
                   {project.category}
                 </span>
                 <span className="font-mono text-[11px] text-neutral-500">
@@ -96,7 +96,7 @@ export function PortfolioCatalog() {
 
               <Link
                 href={`/work/${project.slug}`}
-                className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-[#A50123] dark:text-[#F25C78] hover:underline"
+                className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-[#3B2418] dark:text-[#C89B84] hover:underline"
               >
                 View case study
                 <ArrowRight className="h-4 w-4" />
