@@ -19,8 +19,8 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
             <span className="h-2 w-2 rounded-full bg-neutral-300 dark:bg-neutral-700" />
             <span className="h-2 w-2 rounded-full bg-neutral-300 dark:bg-neutral-700" />
           </div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#541E32]/10 px-2 py-0.5 font-mono text-[9px] font-medium text-[#541E32] dark:text-[#df8da9]">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#541E32] dark:bg-[#df8da9]" />
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#C5F467]/25 px-2 py-0.5 font-mono text-[9px] font-medium text-[#4B6B0A] dark:bg-[#C5F467]/15 dark:text-[#C5F467]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#4B6B0A] dark:bg-[#C5F467]" />
             {variant === "nexus-erp" && "ERP · LEDGER"}
             {variant === "verve-saas" && "SAAS · BILLING"}
             {variant === "meridian-ai" && "AI · EXTRACT"}
@@ -34,13 +34,13 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
           <div className="my-auto grid grid-cols-12 gap-2.5 pt-2">
             <div className="col-span-4 flex flex-col justify-between rounded-lg border border-neutral-200/80 bg-neutral-50/80 p-2.5 dark:border-neutral-800 dark:bg-neutral-950">
               <div className="space-y-1.5 text-[10px]">
-                <div className="rounded bg-[#541E32] px-2 py-1 font-medium text-white">
+                <div className="rounded bg-[#C5F467] px-2 py-1 font-medium text-neutral-950">
                   Ledger
                 </div>
                 <div className="px-2 py-0.5 text-neutral-500">Orders</div>
                 <div className="px-2 py-0.5 text-neutral-500">Stock</div>
               </div>
-              <div className="font-mono text-[9px] text-[#541E32] dark:text-[#df8da9]">
+              <div className="font-mono text-[9px] text-[#4B6B0A] dark:text-[#C5F467]">
                 Hub Synced
               </div>
             </div>
@@ -54,7 +54,7 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
                 </div>
                 <div className="rounded-lg border border-neutral-200/80 p-2.5 dark:border-neutral-800">
                   <div className="text-[9px] text-neutral-500">Integrity</div>
-                  <div className="mt-0.5 font-display text-sm font-semibold text-[#541E32] dark:text-[#df8da9]">
+                  <div className="mt-0.5 font-display text-sm font-semibold text-[#4B6B0A] dark:text-[#C5F467]">
                     100%
                   </div>
                 </div>
@@ -63,7 +63,7 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
                 {[45, 62, 54, 78, 70, 94].map((h, i) => (
                   <div
                     key={i}
-                    className="flex-1 rounded-t-sm bg-[#541E32]"
+                    className="flex-1 rounded-t-sm bg-[#C5F467]"
                     style={{ height: `${h}%`, opacity: 0.4 + i * 0.1 }}
                   />
                 ))}
@@ -83,7 +83,7 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
                   Growth Plan · RBAC
                 </div>
               </div>
-              <span className="rounded-md bg-[#541E32] px-2.5 py-1 text-[9px] font-medium text-white">
+              <span className="rounded-md bg-[#C5F467] px-2.5 py-1 text-[9px] font-medium text-neutral-950">
                 Active
               </span>
             </div>
@@ -91,23 +91,23 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
               <div>
                 <div className="flex justify-between text-[9px] text-neutral-500">
                   <span>API Quota</span>
-                  <span className="font-mono text-[#541E32] dark:text-[#df8da9]">
+                  <span className="font-mono text-[#4B6B0A] dark:text-[#C5F467]">
                     78%
                   </span>
                 </div>
                 <div className="mt-1 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900">
-                  <div className="h-1.5 w-[78%] rounded-full bg-[#541E32]" />
+                  <div className="h-1.5 w-[78%] rounded-full bg-[#C5F467]" />
                 </div>
               </div>
               <div>
                 <div className="flex justify-between text-[9px] text-neutral-500">
                   <span>Team Seats</span>
-                  <span className="font-mono text-[#541E32] dark:text-[#df8da9]">
+                  <span className="font-mono text-[#4B6B0A] dark:text-[#C5F467]">
                     18 / 25
                   </span>
                 </div>
                 <div className="mt-1 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900">
-                  <div className="h-1.5 w-[72%] rounded-full bg-[#541E32]/75" />
+                  <div className="h-1.5 w-[72%] rounded-full bg-[#C5F467]/75" />
                 </div>
               </div>
             </div>
@@ -130,19 +130,19 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
                   <span className="font-mono">$0.00</span>
                 </div>
               </div>
-              <div className="font-mono text-[9px] text-[#541E32] dark:text-[#df8da9]">
+              <div className="font-mono text-[9px] text-[#4B6B0A] dark:text-[#C5F467]">
                 98.6% Conf.
               </div>
             </div>
-            <div className="flex flex-col justify-between rounded-lg border border-[#541E32]/35 bg-[#541E32]/5 p-3 dark:bg-[#541E32]/10">
-              <div className="font-mono text-[9px] text-[#541E32] dark:text-[#df8da9]">
+            <div className="flex flex-col justify-between rounded-lg border border-[#C5F467]/35 bg-[#C5F467]/5 p-3 dark:bg-[#C5F467]/10">
+              <div className="font-mono text-[9px] text-[#4B6B0A] dark:text-[#C5F467]">
                 JSON OUTPUT
               </div>
               <div className="my-2 font-mono text-[9px] leading-relaxed text-neutral-700 dark:text-neutral-300">
                 <div>{`"valid": true`}</div>
                 <div>{`"total": 1720`}</div>
               </div>
-              <div className="rounded bg-[#541E32] py-1 text-center text-[9px] font-medium text-white">
+              <div className="rounded bg-[#C5F467] py-1 text-center text-[9px] font-medium text-neutral-950">
                 Approve
               </div>
             </div>
@@ -164,7 +164,7 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
                   {sku}
                 </span>
                 <span className="text-neutral-500">{qty} qty</span>
-                <span className="text-[#541E32] dark:text-[#df8da9]">
+                <span className="text-[#4B6B0A] dark:text-[#C5F467]">
                   {price}
                 </span>
               </div>
@@ -175,7 +175,7 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
         {variant === "fieldpulse-mobile" && (
           <div className="my-auto flex items-center justify-center gap-4 pt-2">
             <div className="w-36 space-y-1.5 rounded-lg border border-neutral-200/80 bg-neutral-50/80 p-2.5 dark:border-neutral-800 dark:bg-neutral-950">
-              <div className="font-mono text-[9px] text-[#541E32] dark:text-[#df8da9]">
+              <div className="font-mono text-[9px] text-[#4B6B0A] dark:text-[#C5F467]">
                 DISPATCH
               </div>
               <div className="text-[10px] font-medium text-neutral-900 dark:text-white">
@@ -190,7 +190,7 @@ export function ProjectMockup({ variant, title }: ProjectMockupProps) {
               <div className="rounded border border-neutral-200 bg-white p-1.5 text-center font-mono text-[8px] text-neutral-700 dark:border-neutral-800 dark:bg-black dark:text-neutral-300">
                 Signed ✓
               </div>
-              <div className="rounded bg-[#541E32] py-0.5 text-center text-[8px] font-medium text-white">
+              <div className="rounded bg-[#C5F467] py-0.5 text-center text-[8px] font-medium text-neutral-950">
                 Sync
               </div>
             </div>

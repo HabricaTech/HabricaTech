@@ -19,7 +19,7 @@ export default function ContactPage() {
         />
         <div className="relative mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#541E32] dark:text-[#df8da9]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#4B6B0A] dark:text-[#C5F467]">
               Contact
             </p>
             <h1 className="mt-3 font-display text-4xl font-semibold tracking-[-0.02em] text-neutral-950 dark:text-white sm:text-5xl">
@@ -46,7 +46,7 @@ export default function ContactPage() {
                     <div className="text-xs text-neutral-500">Email</div>
                     <a
                       href={`mailto:${siteConfig.email}`}
-                      className="font-medium text-[#541E32] hover:underline"
+                      className="font-medium text-[#4B6B0A] dark:text-[#C5F467] hover:underline"
                     >
                       {siteConfig.email}
                     </a>
