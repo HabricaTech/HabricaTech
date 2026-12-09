@@ -110,9 +110,9 @@ export function ContactForm() {
     return (
       <div
         role="status"
-        className="rounded-xl border border-[#0F6863] bg-white p-8 dark:bg-black"
+        className="rounded-xl border border-[#541E32] bg-white p-8 dark:bg-black"
       >
-        <CheckCircle2 className="h-7 w-7 text-[#0F6863]" />
+        <CheckCircle2 className="h-7 w-7 text-[#541E32]" />
         <h2 className="mt-4 font-display text-2xl font-semibold text-neutral-950 dark:text-white">
           Inquiry Received
         </h2>
@@ -135,7 +135,7 @@ export function ContactForm() {
         <button
           type="button"
           onClick={() => setSuccess(null)}
-          className="mt-6 rounded-lg border border-neutral-200 px-4 py-2 text-sm font-medium text-neutral-950 hover:border-[#0F6863] dark:border-neutral-800 dark:text-white"
+          className="mt-6 rounded-lg border border-neutral-200 px-4 py-2 text-sm font-medium text-neutral-950 hover:border-[#541E32] dark:border-neutral-800 dark:text-white"
         >
           Send another inquiry
         </button>
@@ -189,7 +189,7 @@ export function ContactForm() {
             htmlFor="contact-name"
             className="block text-sm font-medium text-neutral-950 dark:text-white"
           >
-            Name <span className="text-[#0F6863]">*</span>
+            Name <span className="text-[#541E32]">*</span>
           </label>
           <input
             id="contact-name"
@@ -204,7 +204,7 @@ export function ContactForm() {
             className={`${inputBase} ${
               errors.name
                 ? "border-rose-500"
-                : "border-neutral-200 focus:border-[#0F6863] dark:border-neutral-800 dark:focus:border-[#0F6863]"
+                : "border-neutral-200 focus:border-[#541E32] dark:border-neutral-800 dark:focus:border-[#541E32]"
             }`}
           />
           {errors.name && (
@@ -219,7 +219,7 @@ export function ContactForm() {
             htmlFor="contact-company"
             className="block text-sm font-medium text-neutral-950 dark:text-white"
           >
-            Company name <span className="text-[#0F6863]">*</span>
+            Company name <span className="text-[#541E32]">*</span>
           </label>
           <input
             id="contact-company"
@@ -234,7 +234,7 @@ export function ContactForm() {
             className={`${inputBase} ${
               errors.company
                 ? "border-rose-500"
-                : "border-neutral-200 focus:border-[#0F6863] dark:border-neutral-800 dark:focus:border-[#0F6863]"
+                : "border-neutral-200 focus:border-[#541E32] dark:border-neutral-800 dark:focus:border-[#541E32]"
             }`}
           />
           {errors.company && (
@@ -249,7 +249,7 @@ export function ContactForm() {
             htmlFor="contact-email"
             className="block text-sm font-medium text-neutral-950 dark:text-white"
           >
-            Email address <span className="text-[#0F6863]">*</span>
+            Email address <span className="text-[#541E32]">*</span>
           </label>
           <input
             id="contact-email"
@@ -264,7 +264,7 @@ export function ContactForm() {
             className={`${inputBase} ${
               errors.email
                 ? "border-rose-500"
-                : "border-neutral-200 focus:border-[#0F6863] dark:border-neutral-800 dark:focus:border-[#0F6863]"
+                : "border-neutral-200 focus:border-[#541E32] dark:border-neutral-800 dark:focus:border-[#541E32]"
             }`}
           />
           {errors.email && (
@@ -294,7 +294,7 @@ export function ContactForm() {
             className={`${inputBase} ${
               errors.phone
                 ? "border-rose-500"
-                : "border-neutral-200 focus:border-[#0F6863] dark:border-neutral-800 dark:focus:border-[#0F6863]"
+                : "border-neutral-200 focus:border-[#541E32] dark:border-neutral-800 dark:focus:border-[#541E32]"
             }`}
           />
           {errors.phone && (
@@ -309,7 +309,7 @@ export function ContactForm() {
             htmlFor="contact-service"
             className="block text-sm font-medium text-neutral-950 dark:text-white"
           >
-            Service required <span className="text-[#0F6863]">*</span>
+            Service required <span className="text-[#541E32]">*</span>
           </label>
           <select
             id="contact-service"
@@ -321,7 +321,7 @@ export function ContactForm() {
             className={`${inputBase} ${
               errors.service
                 ? "border-rose-500"
-                : "border-neutral-200 focus:border-[#0F6863] dark:border-neutral-800 dark:focus:border-[#0F6863]"
+                : "border-neutral-200 focus:border-[#541E32] dark:border-neutral-800 dark:focus:border-[#541E32]"
             }`}
           >
             <option value="">Select a service...</option>
@@ -351,7 +351,7 @@ export function ContactForm() {
             name="budget"
             value={budget}
             onChange={(e) => setBudget(e.target.value)}
-            className={`${inputBase} border-neutral-200 focus:border-[#0F6863] dark:border-neutral-800 dark:focus:border-[#0F6863]`}
+            className={`${inputBase} border-neutral-200 focus:border-[#541E32] dark:border-neutral-800 dark:focus:border-[#541E32]`}
           >
             <option value="">Select estimated budget...</option>
             {budgetOptions.map((option) => (
@@ -368,7 +368,7 @@ export function ContactForm() {
           htmlFor="contact-description"
           className="block text-sm font-medium text-neutral-950 dark:text-white"
         >
-          Project description <span className="text-[#0F6863]">*</span>
+          Project description <span className="text-[#541E32]">*</span>
         </label>
         <textarea
           id="contact-description"
@@ -382,7 +382,7 @@ export function ContactForm() {
           className={`${inputBase} ${
             errors.description
               ? "border-rose-500"
-              : "border-neutral-200 focus:border-[#0F6863] dark:border-neutral-800 dark:focus:border-[#0F6863]"
+              : "border-neutral-200 focus:border-[#541E32] dark:border-neutral-800 dark:focus:border-[#541E32]"
           }`}
         />
         {errors.description && (
@@ -399,7 +399,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex items-center gap-2 rounded-lg bg-[#0F6863] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#0c5450] disabled:opacity-60"
+          className="inline-flex items-center gap-2 rounded-lg bg-[#541E32] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#421627] disabled:opacity-60"
         >
           {submitting ? (
             <>

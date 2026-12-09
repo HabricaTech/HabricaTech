@@ -13,7 +13,7 @@ export function CaseStudyInspector({ project }: { project: ProjectItem }) {
       className="scroll-mt-24 rounded-xl border border-neutral-200 bg-white p-4 dark:border-neutral-800 dark:bg-black sm:p-6"
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <span className="font-mono text-xs uppercase tracking-wider text-[#0F6863]">
+        <span className="font-mono text-xs uppercase tracking-wider text-[#541E32]">
           {project.previewSummary.moduleLabel}
         </span>
 
@@ -23,7 +23,7 @@ export function CaseStudyInspector({ project }: { project: ProjectItem }) {
             onClick={() => setView("ui")}
             className={`rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
               view === "ui"
-                ? "bg-[#0F6863] text-white"
+                ? "bg-[#541E32] text-white"
                 : "text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
             }`}
           >
@@ -34,7 +34,7 @@ export function CaseStudyInspector({ project }: { project: ProjectItem }) {
             onClick={() => setView("architecture")}
             className={`rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
               view === "architecture"
-                ? "bg-[#0F6863] text-white"
+                ? "bg-[#541E32] text-white"
                 : "text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
             }`}
           >
@@ -55,7 +55,7 @@ export function CaseStudyInspector({ project }: { project: ProjectItem }) {
               <div className="text-xs text-neutral-500">
                 {project.previewSummary.primaryMetricLabel}
               </div>
-              <div className="mt-1 font-display text-base font-semibold text-[#0F6863]">
+              <div className="mt-1 font-display text-base font-semibold text-[#541E32]">
                 {project.previewSummary.primaryMetricValue}
               </div>
             </div>
@@ -63,7 +63,7 @@ export function CaseStudyInspector({ project }: { project: ProjectItem }) {
               <div className="text-xs text-neutral-500">
                 {project.previewSummary.secondaryMetricLabel}
               </div>
-              <div className="mt-1 font-display text-base font-semibold text-[#0F6863]">
+              <div className="mt-1 font-display text-base font-semibold text-[#541E32]">
                 {project.previewSummary.secondaryMetricValue}
               </div>
             </div>
@@ -74,7 +74,7 @@ export function CaseStudyInspector({ project }: { project: ProjectItem }) {
                 key={idx}
                 className="rounded-lg border border-neutral-200 bg-white p-3.5 dark:border-neutral-800 dark:bg-black"
               >
-                <span className="mr-2 font-mono text-xs text-[#0F6863]">
+                <span className="mr-2 font-mono text-xs text-[#541E32]">
                   0{idx + 1}.
                 </span>
                 {note}

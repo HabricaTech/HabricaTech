@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <section className="flex min-h-[60vh] items-center justify-center bg-white px-6 py-24 dark:bg-black">
       <div className="max-w-md text-center">
-        <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#0F6863]">
+        <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#541E32]">
           404 · Page Not Found
         </span>
         <h1 className="mt-3 font-display text-3xl font-semibold text-neutral-950 dark:text-white">
@@ -17,7 +17,7 @@ export default function NotFound() {
         <div className="mt-7">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 rounded-lg bg-[#0F6863] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#0c5450]"
+            className="inline-flex items-center gap-2 rounded-lg bg-[#541E32] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#421627]"
           >
             <ArrowLeft className="h-4 w-4" />
             Return Home
