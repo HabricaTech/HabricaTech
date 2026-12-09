@@ -20,7 +20,7 @@ export function HeroInterfaceShowcase() {
             onClick={() => setView("web")}
             className={`rounded-md px-3 py-1 text-xs font-medium transition-colors ${
               view === "web"
-                ? "bg-[#C5F467] text-neutral-950"
+                ? "bg-[#172B45] text-white"
                 : "text-neutral-500 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
             }`}
           >
@@ -31,7 +31,7 @@ export function HeroInterfaceShowcase() {
             onClick={() => setView("mobile")}
             className={`rounded-md px-3 py-1 text-xs font-medium transition-colors ${
               view === "mobile"
-                ? "bg-[#C5F467] text-neutral-950"
+                ? "bg-[#172B45] text-white"
                 : "text-neutral-500 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-white"
             }`}
           >
@@ -48,7 +48,7 @@ export function HeroInterfaceShowcase() {
                 <div className="h-2.5 w-28 rounded-full bg-neutral-200 dark:bg-neutral-800" />
                 <div className="h-4 w-44 rounded-full bg-neutral-900 dark:bg-white" />
               </div>
-              <span className="h-7 w-20 rounded-md bg-[#C5F467]" />
+              <span className="h-7 w-20 rounded-md bg-[#172B45]" />
             </div>
 
             <div className="grid grid-cols-3 gap-3">
@@ -61,7 +61,7 @@ export function HeroInterfaceShowcase() {
                   <div className="mt-3 h-5 w-16 rounded-full bg-neutral-900 dark:bg-white" />
                   <div className="mt-3 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900">
                     <div
-                      className="h-1.5 rounded-full bg-[#C5F467]"
+                      className="h-1.5 rounded-full bg-[#172B45]"
                       style={{ width: `${val}%` }}
                     />
                   </div>
@@ -73,7 +73,7 @@ export function HeroInterfaceShowcase() {
               {[35, 52, 44, 68, 60, 82, 74, 96].map((h, i) => (
                 <div
                   key={i}
-                  className="flex-1 rounded-sm bg-[#C5F467]"
+                  className="flex-1 rounded-sm bg-[#172B45]"
                   style={{ height: `${h}%`, opacity: 0.35 + i * 0.08 }}
                 />
               ))}
@@ -83,13 +83,13 @@ export function HeroInterfaceShowcase() {
           <div className="mx-auto max-w-[220px] rounded-2xl border border-neutral-200 bg-neutral-50 p-4 dark:border-neutral-800 dark:bg-neutral-950">
             <div className="mx-auto mb-4 h-1 w-10 rounded-full bg-neutral-300 dark:bg-neutral-700" />
             <div className="space-y-3">
-              <div className="h-3 w-20 rounded-full bg-[#C5F467]" />
+              <div className="h-3 w-20 rounded-full bg-[#172B45]" />
               <div className="h-4 w-32 rounded-full bg-neutral-900 dark:bg-white" />
               <div className="space-y-2 pt-2">
                 <div className="h-9 rounded-lg border border-neutral-200 bg-white dark:border-neutral-800 dark:bg-black" />
                 <div className="h-9 rounded-lg border border-neutral-200 bg-white dark:border-neutral-800 dark:bg-black" />
               </div>
-              <div className="h-9 rounded-lg bg-[#C5F467]" />
+              <div className="h-9 rounded-lg bg-[#172B45]" />
             </div>
           </div>
         )}
