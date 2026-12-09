@@ -108,7 +108,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-4xl px-6 text-center">
           <h1 className="font-display text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-neutral-950 dark:text-white sm:text-6xl lg:text-[4.15rem]">
             Building Digital Solutions That{" "}
-            <span className="text-[#6E3511] dark:text-[#D98B5F]">
+            <span className="text-[#3B2418] dark:text-[#C89B84]">
               Move Businesses Forward.
             </span>
           </h1>
@@ -122,14 +122,14 @@ export default function HomePage() {
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3.5">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#6E3511] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#6E3511]/20 transition-all hover:-translate-y-0.5 hover:bg-[#55280c] hover:shadow-xl hover:shadow-[#6E3511]/30"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#3B2418] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#3B2418]/20 transition-all hover:-translate-y-0.5 hover:bg-[#2a1910] hover:shadow-xl hover:shadow-[#3B2418]/30"
             >
               Start a Project
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/work"
-              className="inline-flex items-center rounded-xl border border-neutral-200 bg-white/90 px-6 py-3.5 text-sm font-medium text-neutral-950 shadow-sm backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-[#6E3511] hover:text-[#6E3511] dark:border-neutral-800 dark:bg-neutral-950/90 dark:text-white dark:hover:border-[#6E3511] dark:hover:text-[#D98B5F]"
+              className="inline-flex items-center rounded-xl border border-neutral-200 bg-white/90 px-6 py-3.5 text-sm font-medium text-neutral-950 shadow-sm backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-[#3B2418] hover:text-[#3B2418] dark:border-neutral-800 dark:bg-neutral-950/90 dark:text-white dark:hover:border-[#3B2418] dark:hover:text-[#C89B84]"
             >
               Explore Our Work
             </Link>
@@ -142,7 +142,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-6">
           <FadeIn className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#6E3511] dark:text-[#D98B5F]">
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#3B2418] dark:text-[#C89B84]">
                 Capabilities
               </p>
               <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-neutral-950 dark:text-white sm:text-4xl">
@@ -151,7 +151,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/services"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#6E3511] dark:text-[#D98B5F] transition-colors hover:underline dark:text-[#D98B5F]"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#3B2418] dark:text-[#C89B84] transition-colors hover:underline dark:text-[#C89B84]"
             >
               All 10 services
               <ArrowRight className="h-3.5 w-3.5" />
@@ -169,7 +169,7 @@ export default function HomePage() {
                   className="group flex h-full items-start justify-between p-7 transition-colors hover:bg-neutral-50/90 dark:hover:bg-neutral-950"
                 >
                   <div className="flex items-start gap-4">
-                    <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#6E3511]/20 bg-[#6E3511]/8 text-[#6E3511] dark:text-[#D98B5F] transition-colors group-hover:bg-[#6E3511] group-hover:text-white dark:border-[#6E3511]/30 dark:bg-[#6E3511]/15 dark:text-[#D98B5F]">
+                    <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#3B2418]/20 bg-[#3B2418]/8 text-[#3B2418] dark:text-[#C89B84] transition-colors group-hover:bg-[#3B2418] group-hover:text-white dark:border-[#3B2418]/30 dark:bg-[#3B2418]/15 dark:text-[#C89B84]">
                       <ServiceIcon name={item.iconName} className="h-4 w-4" />
                     </span>
                     <div>
@@ -181,7 +181,7 @@ export default function HomePage() {
                       </p>
                     </div>
                   </div>
-                  <ArrowUpRight className="h-4 w-4 shrink-0 text-neutral-400 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#6E3511] dark:group-hover:text-[#D98B5F]" />
+                  <ArrowUpRight className="h-4 w-4 shrink-0 text-neutral-400 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#3B2418] dark:group-hover:text-[#C89B84]" />
                 </Link>
               </StaggerItem>
             ))}
@@ -194,7 +194,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-6">
           <FadeIn className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#6E3511] dark:text-[#D98B5F]">
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#3B2418] dark:text-[#C89B84]">
                 Selected Work
               </p>
               <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-neutral-950 dark:text-white sm:text-4xl">
@@ -203,7 +203,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/work"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#6E3511] dark:text-[#D98B5F] transition-colors hover:underline dark:text-[#D98B5F]"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#3B2418] dark:text-[#C89B84] transition-colors hover:underline dark:text-[#C89B84]"
             >
               Explore portfolio
               <ArrowRight className="h-3.5 w-3.5" />
@@ -215,7 +215,7 @@ export default function HomePage() {
               <StaggerItem key={project.slug}>
                 <Link
                   href={`/work/${project.slug}`}
-                  className="group block rounded-2xl border border-neutral-200/90 bg-white p-5 shadow-[0_2px_16px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-1 hover:border-[#6E3511]/50 hover:shadow-[0_14px_34px_rgba(110,53,17,0.10)] dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#6E3511]/60"
+                  className="group block rounded-2xl border border-neutral-200/90 bg-white p-5 shadow-[0_2px_16px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-1 hover:border-[#3B2418]/50 hover:shadow-[0_14px_34px_rgba(59,36,24,0.10)] dark:border-neutral-800 dark:bg-black dark:shadow-none dark:hover:border-[#3B2418]/60"
                 >
                   <ProjectMockup
                     variant={project.previewVariant}
@@ -223,14 +223,14 @@ export default function HomePage() {
                   />
                   <div className="mt-5 flex items-center justify-between gap-3 px-1">
                     <div>
-                      <span className="font-mono text-[11px] uppercase tracking-wider text-[#6E3511] dark:text-[#D98B5F]">
+                      <span className="font-mono text-[11px] uppercase tracking-wider text-[#3B2418] dark:text-[#C89B84]">
                         {project.category}
                       </span>
                       <h3 className="mt-1 font-display text-base font-semibold text-neutral-950 dark:text-white">
                         {project.name}
                       </h3>
                     </div>
-                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-neutral-200 text-neutral-500 transition-colors group-hover:border-[#6E3511] group-hover:bg-[#6E3511] group-hover:text-white dark:border-neutral-800">
+                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-neutral-200 text-neutral-500 transition-colors group-hover:border-[#3B2418] group-hover:bg-[#3B2418] group-hover:text-white dark:border-neutral-800">
                       <ArrowUpRight className="h-4 w-4" />
                     </span>
                   </div>
@@ -246,13 +246,13 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-6">
           <div className="grid gap-12 lg:grid-cols-12">
             <FadeIn className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#6E3511] dark:text-[#D98B5F]">
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#3B2418] dark:text-[#C89B84]">
                 Why Habrica Tech
               </p>
               <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-neutral-950 dark:text-white">
                 Built for long-term clarity.
               </h2>
-              <div className="mt-5 h-0.5 w-12 bg-[#6E3511]" />
+              <div className="mt-5 h-0.5 w-12 bg-[#3B2418]" />
             </FadeIn>
 
             <StaggerList className="divide-y divide-neutral-200 border-y border-neutral-200 dark:divide-neutral-800 dark:border-neutral-800 lg:col-span-8">
@@ -262,7 +262,7 @@ export default function HomePage() {
                   className="flex flex-col justify-between gap-1.5 py-5 transition-colors hover:bg-neutral-50/70 dark:hover:bg-neutral-950/60 sm:flex-row sm:items-center sm:px-3"
                 >
                   <div className="flex items-center gap-3.5">
-                    <span className="font-mono text-xs font-medium text-[#6E3511] dark:text-[#D98B5F]">
+                    <span className="font-mono text-xs font-medium text-[#3B2418] dark:text-[#C89B84]">
                       {item.number}
                     </span>
                     <h3 className="font-display text-base font-semibold text-neutral-950 dark:text-white">
@@ -283,7 +283,7 @@ export default function HomePage() {
       <section className="border-t border-neutral-200/80 bg-neutral-50/70 py-20 dark:border-neutral-900 dark:bg-neutral-950 lg:py-24">
         <div className="mx-auto max-w-6xl px-6">
           <FadeIn>
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#6E3511] dark:text-[#D98B5F]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#3B2418] dark:text-[#C89B84]">
               Process
             </p>
             <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-neutral-950 dark:text-white">
@@ -300,9 +300,9 @@ export default function HomePage() {
               {processItems.map((item) => (
                 <StaggerItem
                   key={item.step}
-                  className="relative rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#6E3511]/50 dark:border-neutral-800 dark:bg-black dark:hover:border-[#6E3511]/60"
+                  className="relative rounded-2xl border border-neutral-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(0,0,0,0.02)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#3B2418]/50 dark:border-neutral-800 dark:bg-black dark:hover:border-[#3B2418]/60"
                 >
-                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#6E3511] font-mono text-xs font-semibold text-white">
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#3B2418] font-mono text-xs font-semibold text-white">
                     {item.step}
                   </span>
                   <h3 className="mt-4 font-display text-base font-semibold text-neutral-950 dark:text-white">
