@@ -129,7 +129,7 @@ export default function HomePage() {
             </Link>
             <Link
               href="/work"
-              className="inline-flex items-center rounded-xl border border-neutral-200 bg-white/90 px-6 py-3.5 text-sm font-medium text-neutral-950 shadow-sm backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-[#EF6905] hover:text-[#B84E00] dark:text-[#EF6905] dark:border-neutral-800 dark:bg-neutral-950/90 dark:text-white dark:hover:border-[#EF6905] dark:hover:text-[#EF6905]"
+              className="inline-flex items-center rounded-xl border border-neutral-200 bg-white/90 px-6 py-3.5 text-sm font-medium text-neutral-950 shadow-sm backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-[#EF6905] hover:text-[#B84E00] dark:border-neutral-800 dark:bg-neutral-950/90 dark:text-white dark:hover:border-[#EF6905] dark:hover:text-[#EF6905]"
             >
               Explore Our Work
             </Link>

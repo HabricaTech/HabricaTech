@@ -33,7 +33,7 @@ export function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-neutral-600 transition-colors hover:text-[#B84E00] dark:text-[#EF6905] dark:text-neutral-400 dark:hover:text-[#EF6905]"
+                      className="text-neutral-600 transition-colors hover:text-[#B84E00] dark:text-neutral-400 dark:hover:text-[#EF6905]"
                     >
                       {link.label}
                     </Link>
@@ -51,7 +51,7 @@ export function Footer() {
                   <li key={service.id}>
                     <Link
                       href={`/services#${service.id}`}
-                      className="text-neutral-600 transition-colors hover:text-[#B84E00] dark:text-[#EF6905] dark:text-neutral-400 dark:hover:text-[#EF6905]"
+                      className="text-neutral-600 transition-colors hover:text-[#B84E00] dark:text-neutral-400 dark:hover:text-[#EF6905]"
                     >
                       {service.shortTitle}
                     </Link>
