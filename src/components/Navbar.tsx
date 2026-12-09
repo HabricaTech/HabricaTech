@@ -57,7 +57,7 @@ export function Navbar() {
                 href={item.href}
                 className={`relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
                   active
-                    ? "text-[#3B2418] dark:text-[#C89B84] bg-[#3B2418]/8 dark:bg-[#3B2418]/15 dark:text-[#C89B84]"
+                    ? "text-[#B84E00] dark:text-[#EF6905] bg-[#EF6905]/8 dark:bg-[#EF6905]/15 dark:text-[#EF6905]"
                     : "text-neutral-600 hover:bg-neutral-100/70 hover:text-neutral-950 dark:text-neutral-400 dark:hover:bg-neutral-900 dark:hover:text-white"
                 }`}
               >
@@ -71,7 +71,7 @@ export function Navbar() {
           <ThemeToggle />
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 rounded-lg bg-[#3B2418] px-4 py-2 text-sm font-medium text-white shadow-sm shadow-[#3B2418]/20 transition-all hover:bg-[#2a1910] hover:shadow-md hover:shadow-[#3B2418]/25"
+            className="inline-flex items-center gap-2 rounded-lg bg-[#EF6905] px-4 py-2 text-sm font-semibold text-neutral-950 shadow-sm shadow-[#EF6905]/20 transition-all hover:bg-[#d45b02] hover:shadow-md hover:shadow-[#EF6905]/25"
           >
             Start a Project
             <ArrowRight className="h-3.5 w-3.5" />
@@ -108,7 +108,7 @@ export function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className={`block rounded-lg px-3.5 py-2.5 text-sm font-medium ${
                     active
-                      ? "bg-[#3B2418]/10 text-[#3B2418] dark:text-[#C89B84]"
+                      ? "bg-[#EF6905]/10 text-[#B84E00] dark:text-[#EF6905]"
                       : "text-neutral-700 hover:bg-neutral-100 dark:text-neutral-300 dark:hover:bg-neutral-900"
                   }`}
                 >
@@ -120,7 +120,7 @@ export function Navbar() {
               <Link
                 href="/contact"
                 onClick={() => setMobileOpen(false)}
-                className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#3B2418] px-4 py-2.5 text-sm font-medium text-white"
+                className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#EF6905] px-4 py-2.5 text-sm font-semibold text-neutral-950"
               >
                 Start a Project
                 <ArrowRight className="h-3.5 w-3.5" />

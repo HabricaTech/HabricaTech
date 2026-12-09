@@ -20,11 +20,11 @@ export function CtaBanner({
         <div className="relative overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-950 px-8 py-12 text-white shadow-xl dark:border-neutral-800 dark:bg-neutral-950 sm:px-12 sm:py-14">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#3B2418]/55 blur-3xl"
+            className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#EF6905]/25 blur-3xl"
           />
           <div className="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
             <div className="max-w-xl">
-              <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#C89B84]">
+              <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#EF6905]">
                 Start a Conversation
               </span>
               <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
@@ -38,7 +38,7 @@ export function CtaBanner({
             </div>
             <Link
               href={href}
-              className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-white/15 bg-[#3B2418] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#3B2418]/30 transition-all hover:bg-[#523322]"
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#EF6905] px-6 py-3.5 text-sm font-semibold text-neutral-950 shadow-lg shadow-[#EF6905]/25 transition-all hover:bg-[#ff7d1c]"
             >
               {buttonText}
               <ArrowRight className="h-4 w-4" />

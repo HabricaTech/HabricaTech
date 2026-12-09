@@ -8,8 +8,8 @@
   --fg: #0a0a0a;
   --muted: #525252;
   --border: #e5e5e5;
-  --secondary: #3b2418;
-  --secondary-hover: #2a1910;
+  --secondary: #ef6905;
+  --secondary-hover: #d45b02;
 }
 
 .dark {
@@ -18,8 +18,8 @@
   --fg: #ffffff;
   --muted: #a3a3a3;
   --border: #1f1f1f;
-  --secondary: #3b2418;
-  --secondary-hover: #523322;
+  --secondary: #ef6905;
+  --secondary-hover: #ff7d1c;
 }
 
 @theme inline {
@@ -54,45 +54,41 @@ h4,
 .bg-teal-glow {
   background: radial-gradient(
     ellipse 65% 55% at 50% 0%,
-    rgba(59, 36, 24, 0.14) 0%,
-    rgba(59, 36, 24, 0) 100%
+    rgba(239, 105, 5, 0.14) 0%,
+    rgba(239, 105, 5, 0) 100%
   );
 }
 
 .dark .bg-teal-glow {
   background: radial-gradient(
     ellipse 65% 55% at 50% 0%,
-    rgba(59, 36, 24, 0.5) 0%,
-    rgba(59, 36, 24, 0) 100%
+    rgba(239, 105, 5, 0.22) 0%,
+    rgba(239, 105, 5, 0) 100%
   );
 }
 
 .hero-grid-fade {
   background-image:
-    linear-gradient(to right, rgba(59, 36, 24, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(59, 36, 24, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(184, 78, 0, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 78, 0, 0.08) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 70% 75% at 50% 30%, #000 35%, transparent 100%);
 }
 
 .dark .hero-grid-fade {
   background-image:
-    linear-gradient(to right, rgba(200, 155, 132, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(200, 155, 132, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(239, 105, 5, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(239, 105, 5, 0.08) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 70% 75% at 50% 30%, #000 35%, transparent 100%);
 }
 
 *:focus-visible {
-  outline: 2px solid #3b2418;
+  outline: 2px solid #ef6905;
   outline-offset: 2px;
 }
 
-.dark *:focus-visible {
-  outline: 2px solid #c89b84;
-}
-
 ::selection {
-  background-color: rgba(59, 36, 24, 0.22);
+  background-color: rgba(239, 105, 5, 0.24);
   color: inherit;
 }
